@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farmacia Miorița</title>
+    <link rel="stylesheet" href="../../static/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo">Farmacia Miorița</a>
+        <ul class="nav-links">
+          <li><a href="#acasa">Acasă</a></li>
+          <li><a href="#produse">Produse</a></li>
+          <li><a href="#echipa">Echipa</a></li>
+          <li><a href="#creare_cont">Creare cont</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- acasa -->
+    <section id="acasa" class="acasa">
+      <div class="acasa-content">
+        <h1 class="fade-in">Farmacia Miorița</h1>
+        <p class="fade-in delay-1">
+          Beee!
+        </p>
+        <a href="#produse" class="btn fade-in delay-2">Produse</a>
+      </div>
+    </section>
+
+    <!-- Produse (CSS-only tabs via :target) -->
+    <section id="produse" class="section">
+      <h2 class="section-title">Produsele noastre</h2>
+      <p class="section-subtitle">Alegeți categoria care vă interesează</p>
+
+      <div id="tab-coffee" class="tab-panel">
+        <div class="produse-grid">
+          <div class="produse-card">
+            <div class="produse-card-img">
+              <img
+                src="../../static/Vicodin.jpg"
+                alt="Pastile"
+              />
+            </div>
+            <div class="produse-card-body">
+              <h3>Pastile</h3>
+              <p>Preferatele dependentului de boabe.</p>
+            </div>
+          </div>
+          <div class="produse-card">
+            <div class="produse-card-img">
+              <img
+                src="../../static/Amolda.jpg"
+                alt="Amoldamin"
+              />
+            </div>
+            <div class="produse-card-body">
+              <h3>Amoldamin</h3>
+              <p>Merge cu vodca și romparchin.</p>
+            </div>
+          </div>
+          <div class="produse-card">
+            <div class="produse-card-img">
+              <img
+                src="../../static/citrus.jpg"
+                alt="Vitamine"
+              />
+            </div>
+            <div class="produse-card-body">
+              <h3>Vitamine</h3>
+              <p>Pentru când viitorul este tulburat ca marea.</p>
+            </div>
+          </div>
+          <div class="produse-card">
+            <div class="produse-card-img">
+              <img
+                src="../../static/the_doc2.jpg"
+                alt="Injectabile"
+              />
+            </div>
+            <div class="produse-card-body">
+              <h3>Injectabile</h3>
+              <p>Pentru a face față celor mai mici inconveniente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Echipa -->
+    <section id="echipa" class="section echipa-section">
+      <h2 class="section-title">Echipa noastră</h2>
+      <p class="section-subtitle">Cu ajutorul nostru puteți duce o viață normală.</p>
+      <div class="echipa-grid">
+        <div class="echipa-item">
+          <img
+            src="../../static/echipa.jpg"
+            alt="Echipa"
+          />
+          <div class="echipa-overlay"><span>Trupa de Șoc</span></div>
+        </div>
+        <div class="echipa-item">
+          <img
+            src="../../static/echipa2.jpg"
+            alt="Not silly"
+          />
+          <div class="echipa-overlay"><span>Echipa noastră</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- creare_cont -->
+    <section id="creare_cont" class="section creare_cont-section">
+      <h2 class="section-title">Creare de cont</h2>
+      <p class="section-subtitle">Accesul la restul site-ului se face cu ajutorul unui cont.</p>
+
+      <form class="creare_cont-form" action="#" method="post" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Nume Utilizator</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="pablogonzalez.2008"
+              required
+              minlength="5"
+            />
+          </div>
+          <div class="form-group">
+            <label for="password">Parola</label>
+              <input
+                type="text"
+                id="password"
+                name="password"
+                placeholder="pablogonzalez.2008_password"
+                required
+                minlength="10"
+              />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Nr. Telefon</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="0748 630 790"
+              pattern="[0-9]{4} [0-9]{3} [0-9]{3}"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="pablogonzalez2008@gmail.com"
+              required
+            />
+          </div>
+        </div>
+          <div class="form-row">
+          <div class="form-group">
+            <label for="varsta">Varsta</label>
+            <input
+              type="tel"
+              id="varsta"
+              name="varsta"
+              placeholder="21"
+              maxlength="3"
+              required
+            />
+          </div>
+        </div>
+
+        <button id="buton" type="submit" class="btn btn-full">Creare cont</button>
+
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Farmacia Miorița</h3>
+          <p>
+            Farmacia pentru tine.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Orar</h3>
+          <p>Mon – Fri: 6 AM – 9 PM</p>
+        </div>
+        <div class="footer-col">
+          <h3>Locații</h3>
+          <p>Strada Oilor 10</p>
+          <p>Fieni 135100, Dâmbovița</p>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <p>contact@farmaciamiorita.com</p>
+          <p>07 n-am cartelă</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Farmacia Miorița. All rights reserved.</p>
+      </div>
+    </footer>
+
+
+    <script src="../../static/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+[
+    {
+        "name": "maria",
+        "password": "mariamaria",
+        "phone": "0000 000 000",
+        "email": "maria@maria",
+        "id": 1
+    },
+    {
+        "name": "maria",
+        "password": "mariamaria",
+        "phone": "0000 000 000",
+        "email": "maria@maria",
+        "id": 2
+    },
+    {
+        "name": "maria",
+        "password": "mariamaria",
+        "phone": "0000 000 000",
+        "email": "alex@alex",
+        "id": 3
+    },
+    {
+        "name": "pablogonzalez.2008",
+        "password": "NOTpablogonzalez.2006",
+        "phone": "0000 000 000",
+        "email": "pablogonzalez.2008@gmail.com",
+        "id": 4
+    }
+]
